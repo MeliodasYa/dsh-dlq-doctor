@@ -1,7 +1,7 @@
 {
   "name": "dsh-dlq-doctor",
   "version": "0.1.0",
-  "description": "Zero-token Kafka, RabbitMQ & SQS consumer reliability auditor: flags autoCommit:true / noAck:true data loss on crashes, acking/committing offsets before async processing finishes, swallowed catch blocks dropping poison messages without Dead-Letter Queue routing, unbounded channel.prefetch(0), and Kafka eachBatch handlers starving heartbeats, plus a DLQ retry router generator.",
+  "description": "Zero-token Kafka, RabbitMQ & SQS consumer reliability auditor: flags autoCommit/noAck data loss, premature offset commits before async work completes, swallowed poison messages without DLQ routing, unbounded prefetch(0), and starved Kafka heartbeats, plus a DLQ retry router generator.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
